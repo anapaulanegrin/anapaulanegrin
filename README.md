@@ -1,16 +1,28 @@
-## Hi there 👋
+# Ana Paula Negrín
 
-<!--
-**anapaulanegrin/anapaulanegrin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+Estudiante avanzada en la Universidad Nacional del Sur con formación en desarrollo y testing de software, y buenas prácticas de diseño. Enfoque en trabajo colaborativo dentro de proyectos académicos y exploración autodidacta de nuevas herramientas tecnológicas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+###  Stack Tecnológico y Herramientas
+
+*   **Lenguajes:** TypeScript, Java, SQL, C, Kotlin, Prolog
+*   **Desarrollo Web:** Next.js, React, Tailwind CSS, HTML5
+*   **Testing:** Playwright, Postman, Newman, Grafana k6
+*   **Arquitectura y Prácticas:** Principios SOLID, Clean Code, MVC, MVP, Scrum
+*   **Versionado:** Git, GitHub
+
+---
+
+###  Proyectos Destacados
+
+*    **[Buyer App (Next.js)](https://github.com/anapaulanegrin/buyer-app-next)** 
+    Desarrollo full stack del módulo de compradores para un sistema de Marketplace distribuido. Integración con APIs externas (pagos, envíos, catálogo) y autenticación JWT. *(Fijado en mi perfil)*.
+
+---
+
+###  Contacto
+
+*   **LinkedIn:** [Ana Paula Negrín](https://www.linkedin.com/in/ana-paula-negr%C3%ADn-a15496393/)
+*   **Email:** [anapaulanegrin26@gmail.com](mailto:anapaulanegrin26@gmail.com)
